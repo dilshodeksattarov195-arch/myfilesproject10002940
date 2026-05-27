@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "cartdelete",
+        "uuid": 9049320,
+        "checksum": "xu690k"
+    },
+    "settings": {
+        "retries": 2,
+        "enabled": false,
+        "mode": "production"
+    }
+}
